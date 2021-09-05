@@ -6,7 +6,7 @@ Valory Go attempts to integrate ancient game of Go into a fun and competitive pl
 
 **How does valory preserve user data?**
 
-Currently Valory Go is still in public beta, only preserving players' wallet in app. Valory Go employs Embedded [Gemmer](https://github.com/primecoin/gemmer) to provide in game currencies via blockchain technology. For proper safekeeping of Valory Go's in-game wallet, users must keep in mind to _**only update**_ the app, and _**never uninstall**_ the app which destroys the in-game wallet. Updates can be installed via Google Play or from official release apk.
+Currently Valory Go is still in public beta, only preserving players' wallet in app. Valory Go employs Embedded [Gemmer](https://github.com/primecoin/gemmer) to provide in game currencies via blockchain technology. For proper safekeeping of Valory Go's in-game wallet, users must keep in mind to _**only update**_ the app, and _**never uninstall**_ the app which destroys the in-game wallet. Updates can be installed via Google Play or from Valory's official github release apks.
 
 **How to play?**
 
