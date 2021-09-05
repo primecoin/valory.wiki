@@ -12,7 +12,7 @@ Currently Valory Go is still in public beta, only preserving players' wallet in 
 
 The buttons on the top of the board page are the AI players. Press an AI to challenge and play. Each move needs to be confirmed with a second touch after the red mark is shown, this is to reduce the chance of mistouches. For pass or resign move, double tap on _**pass**_ or _**resign**_. This is also for the purpose of reducing the chance of mistouches. When a move is played, the stone will show a sequence number in red as a confirmation from server.
 
-**I don't know about Go, can I still play**
+**I don't know about Go, can I still play?**
 
 Yes! Go is a game of very simple and elegant rules. The board is 19x19 with 361 grid point. The stones of same color can form a chain or group via neighboring grid connection. Empty neighboring grid points are known as liberty or chi. Stone groups must keep liberty or chi to stay alive, or else they are captured and removed from the board.
 
