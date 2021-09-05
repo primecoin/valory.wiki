@@ -10,10 +10,10 @@ Currently Valory Go is still in public beta, only preserving players' wallet in 
 
 **How to play?**
 
-The buttons on the top of the board page is the AI players. Press an AI to challenge and play. Each move needs to be confirmed with a second touch after the red mark is shown, this is to reduce the chance of mistouches. For pass or resign move, double tap on "pass" or "resign". This is also for the purpose of reducing the chance of mistouches. When a move is played, the stone will show a sequence number in red as a confirmation from server.
+The buttons on the top of the board page are the AI players. Press an AI to challenge and play. Each move needs to be confirmed with a second touch after the red mark is shown, this is to reduce the chance of mistouches. For pass or resign move, double tap on _**pass**_ or _**resign**_. This is also for the purpose of reducing the chance of mistouches. When a move is played, the stone will show a sequence number in red as a confirmation from server.
 
 **I don't know about Go, can I still play**
 
 Yes! Go is a game of very simple and elegant rules. The board is 19x19 with 361 grid point. The stones of same color can form a chain or group via neighboring grid connection. Empty neighboring grid points are known as liberty or chi. Stone groups must keep liberty or chi to stay alive, or else they are captured and removed from the board.
 
-If you haven't played Go before, you can swipe to the user profile/ranking page and adjust your level to beginner, which will start from a low rating where you can play high handicap games with the AI, to practice the basics of Go and earn your ratings gradually. The system will adjust your rating according to the games you played. As your level of play increases, AI will give you less handicap.
+If you haven't played Go before, you can swipe to the user profile/ranking page and adjust your level to beginner, which will start from a low rating where you can play high handicap games with the AI, to practice the basics of Go and earn your ratings gradually. The system will adjust your rating according to the games you played. As your level of play increases, AI will give you less and less handicap.
