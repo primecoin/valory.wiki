@@ -10,7 +10,7 @@ Currently Valory Go is still in public beta, only preserving players' wallet in 
 
 **How to play?**
 
-The buttons on the top of the board page are the AI players. Press an AI to challenge and play. Each move needs to be confirmed with a second touch after the red mark is shown, this is to reduce the chance of mistouches. For pass or resign move, double tap on _**pass**_ or _**resign**_. This is also for the purpose of reducing the chance of mistouches. When a move is played, the stone will show a sequence number in red as a confirmation from server.
+The buttons on the top of the board page are the AI players. Press an AI to challenge and play. Each move needs to be confirmed with a second touch after the red mark is shown, this is to reduce the chance of mistouches. For pass or resign move, double tap on _**pass**_ or _**resign**_. Resign immediately ends the game, while pass only ends the game if both players have passed consecutively. This is also for the purpose of reducing the chance of mistouches. When a move is played, the stone will show a sequence number in red as a confirmation from server.
 
 **I don't know about Go, can I still play?**
 
