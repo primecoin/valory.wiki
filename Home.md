@@ -17,3 +17,7 @@ The buttons on the top of the board page are the AI players. Press an AI to chal
 Yes! Go not only is a game of very simple and elegant rules, but also comes with a handicap system that provides any level players with an exciting game experience. The board is 19x19 with 361 grid point. The stones of same color can form a chain or group via neighboring grid connection. Empty neighboring grid points are known as liberty or chi. Stone groups must keep liberty or chi to stay alive, or else they are captured and removed from the board.
 
 If you haven't played Go before, you can swipe left two pages to the user profile/wallet page and adjust your level to beginner, which will start from a low rating where you can play high handicap games with the AI, to practice the basics of Go and earn your ratings gradually. The system will adjust your rating according to the games you played. As your level of play increases, AI will intelligently give you less and less handicap. Currently there is still a limitation where rating is not adjusted well if player resigns a game or over time, so try play a game to the later stage and pass, or win by ai resign. This way the rating will be adjusted properly.
+
+**Where to find help?**
+
+We provide technical and community support via discord, everyone is welcome to join [_**our community**_](https://discord.gg/m8dFd5NBdJ). Even if you don't need support and just want chat, show your brilliant game, make friends, find tutor or just chat about whatever feel free to join the community!
