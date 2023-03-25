@@ -1,1 +1,1 @@
-All data are distributed on installed phone. 
+All data are stored on installed phone. 
