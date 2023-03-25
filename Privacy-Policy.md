@@ -1,0 +1,1 @@
+All data are distributed on installed phone. 
